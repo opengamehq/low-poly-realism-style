@@ -1,6 +1,6 @@
 # opengame-low-poly-realism-style
 
-Build or restyle an original game in any engine with the gritty, grounded look of early 2000s sixth-generation consoles. Covers realistic proportions, low-resolution photographic textures, baked light, distance fog, animation, sampled sound, menus, HUD and an optional CRT pass.
+Build or restyle an original game in any engine with the gritty, grounded look of early 2000s sixth-generation consoles. Covers realistic proportions, low-resolution photographic textures, baked light, distance fog, animation, sampled sound, menus, HUD and an optional CRT pass. Includes a reference-matching procedure and frame comparison tool.
 
 It is one of the [OpenGame](https://opengame.io) agent skills, which teach a coding agent such
 as Claude Code, Codex, Cursor or OpenCode to build a browser game and put it online.
@@ -22,7 +22,7 @@ How the skills fit into making and shipping a game is at [docs.opengame.io](http
 
 ## Changes
 
-This is version 1.0.0. [CHANGELOG.md](CHANGELOG.md) lists what changed in each one.
+This is version 1.0.1. [CHANGELOG.md](CHANGELOG.md) lists what changed in each one.
 
 ## Issues
 
